@@ -1,0 +1,364 @@
+{
+  "run": "2026-11-30T00:08:37Z",
+  "version": "V3",
+  
+  "results": [
+    {
+      "id": "T1-03",
+      "task": "T1",
+      "check": "Initial pantry content",
+      "recorded_result": "Three initial ingredients verified.",
+      "status": "Pass"
+    },
+    {
+      "id": "T2-03",
+      "task": "T2",
+      "check": "Allergy filtering",
+      "recorded_result": "Peanut stir-fry excluded.",
+      "status": "Pass"
+    },
+    {
+      "id": "T2-04",
+      "task": "T2",
+      "check": "Preparation time filtering",
+      "recorded_result": "35-minute soup excluded.",
+      "status": "Pass"
+    },
+    {
+      "id": "T1-04",
+      "task": "T1",
+      "check": "Three-day reminder boundary",
+      "recorded_result": "Three-day reminder classified as Use soon.",
+      "status": "Pass"
+    },
+    {
+      "id": "T1-05",
+      "task": "T1",
+      "check": "Four-day reminder boundary",
+      "recorded_result": "Four-day reminder not classified as Use soon.",
+      "status": "Pass"
+    },
+    {
+      "id": "T1-06",
+      "task": "T1",
+      "check": "Past reminder dates",
+      "recorded_result": "Past-date ingredient labelled correctly.",
+      "status": "Pass"
+    },
+    {
+      "id": "T2-05",
+      "task": "T2",
+      "check": "Original recipe quantity",
+      "recorded_result": "Base vegetable pasta quantity verified as 200 g.",
+      "status": "Pass"
+    },
+    {
+      "id": "T2-06",
+      "task": "T2",
+      "check": "Pasta serving adjustment",
+      "recorded_result": "Four servings produced 400 g of pasta.",
+      "status": "Pass"
+    },
+    {
+      "id": "T2-07",
+      "task": "T2",
+      "check": "Rice serving adjustment",
+      "recorded_result": "Four servings produced 300 g of rice.",
+      "status": "Pass"
+    },
+    {
+      "id": "T2-08",
+      "task": "T2",
+      "check": "Ingredient matching",
+      "recorded_result": "Unrelated ingredients excluded.",
+      "status": "Pass"
+    },
+    {
+      "id": "T1-07",
+      "task": "T1",
+      "check": "Recognition of newly added ingredients",
+      "recorded_result": "Newly added zucchini recognized.",
+      "status": "Pass"
+    },
+    {
+      "id": "T2-09",
+      "task": "T2",
+      "check": "Recommendation priority",
+      "recorded_result": "Zucchini skillet ranked first.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-02",
+      "task": "V3 revision",
+      "check": "Recommendation explanation",
+      "recorded_result": "Recommendation reason identifies the ingredient.",
+      "status": "Pass"
+    },
+    {
+      "id": "T1-08",
+      "task": "T1",
+      "check": "Zero quantity validation",
+      "recorded_result": "Zero quantity rejected.",
+      "status": "Pass"
+    },
+    {
+      "id": "T1-09",
+      "task": "T1",
+      "check": "Negative quantity validation",
+      "recorded_result": "Negative quantities rejected.",
+      "status": "Pass"
+    },
+    {
+      "id": "T1-10",
+      "task": "T1",
+      "check": "Decimal quantity validation",
+      "recorded_result": "Decimal quantities accepted.",
+      "status": "Pass"
+    },
+    {
+      "id": "T1-11",
+      "task": "T1",
+      "check": "Invalid calendar dates",
+      "recorded_result": "Invalid leap dates rejected.",
+      "status": "Pass"
+    },
+    {
+      "id": "T1-12",
+      "task": "T1",
+      "check": "Valid calendar dates",
+      "recorded_result": "Valid dates accepted.",
+      "status": "Pass"
+    },
+    {
+      "id": "T3-03",
+      "task": "T3",
+      "check": "Gram quantity increments",
+      "recorded_result": "Gram quantity increment verified as 50 g.",
+      "status": "Pass"
+    },
+    {
+      "id": "T3-04",
+      "task": "T3",
+      "check": "Can quantity increments",
+      "recorded_result": "Can quantity increment verified as one.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-03",
+      "task": "V3 revision",
+      "check": "Recipe recommendation transparency",
+      "recorded_result": "Recommendation explanation displayed.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-04",
+      "task": "V3 revision",
+      "check": "Serving control discoverability",
+      "recorded_result": "Labelled serving controls displayed.",
+      "status": "Pass"
+    },
+    {
+      "id": "W-03",
+      "task": "Website",
+      "check": "Existing navigation",
+      "recorded_result": "Back to Meals navigation preserved.",
+      "status": "Pass"
+    },
+    {
+      "id": "T2-10",
+      "task": "T2",
+      "check": "Recipe ingredient visibility",
+      "recorded_result": "Ingredient quantities displayed.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-05",
+      "task": "V3 revision",
+      "check": "Grocery quantity editing",
+      "recorded_result": "Edit quantity control available.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-06",
+      "task": "V3 revision",
+      "check": "Saving grocery modifications",
+      "recorded_result": "Explicit Save action required.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-07",
+      "task": "V3 revision",
+      "check": "Meal recommendation summary",
+      "recorded_result": "Recommendation reason summary available.",
+      "status": "Pass"
+    },
+    {
+      "id": "T2-11",
+      "task": "T2",
+      "check": "Meal preference controls",
+      "recorded_result": "Serving and maximum-time filters available.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-08",
+      "task": "V3 revision",
+      "check": "Contextual onboarding",
+      "recorded_result": "Contextual pantry dashboard available.",
+      "status": "Pass"
+    },
+    {
+      "id": "T1-13",
+      "task": "T1",
+      "check": "Primary pantry action",
+      "recorded_result": "Add ingredient remains the primary action.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-09",
+      "task": "V3 revision",
+      "check": "Optional user assistance",
+      "recorded_result": "How It Works option available.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-10",
+      "task": "V3 revision",
+      "check": "Explanation of core workflow",
+      "recorded_result": "Three core task steps explained.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-11",
+      "task": "V3 revision",
+      "check": "Use soon terminology",
+      "recorded_result": "Use soon explained.",
+      "status": "Pass"
+    },
+    {
+      "id": "P-02",
+      "task": "Profile",
+      "check": "Preference preservation",
+      "recorded_result": "Allergy controls and preference inputs retained.",
+      "status": "Pass"
+    },
+    {
+      "id": "P-03",
+      "task": "Profile",
+      "check": "Help and data information",
+      "recorded_result": "Optional guide and local-data explanation available.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-12",
+      "task": "V3 revision",
+      "check": "Grocery shopping progress",
+      "recorded_result": "Progress displayed and existing logic preserved.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-13",
+      "task": "V3 revision",
+      "check": "Removal of development terminology",
+      "recorded_result": "Test date text not displayed in the pantry.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-14",
+      "task": "V3 revision",
+      "check": "Separation of developer controls",
+      "recorded_result": "Participant reset control no longer exposed.",
+      "status": "Pass"
+    },
+    {
+      "id": "P-04",
+      "task": "Profile",
+      "check": "Data transparency",
+      "recorded_result": "Normal data transparency information displayed.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-15",
+      "task": "V3 revision",
+      "check": "Help page terminology",
+      "recorded_result": "Demo-specific language not present.",
+      "status": "Pass"
+    },
+    {
+      "id": "T1-01",
+      "task": "T1",
+      "check": "Pantry dashboard interaction",
+      "recorded_result": "Dashboard heading and Add ingredient control rendered.",
+      "status": "Pass"
+    },
+    {
+      "id": "T1-02",
+      "task": "T1",
+      "check": "Adding an ingredient with an upcoming reminder",
+      "test_data": {
+        "ingredient": "Zucchini",
+        "quantity": 2,
+        "unit": "units",
+        "reminder_date": "2026-11-07",
+        "reference_test_date": "2026-11-05"
+      },
+      "recorded_result": "Use soon status displayed after adding zucchini.",
+      "status": "Pass"
+    },
+    {
+      "id": "T2-01",
+      "task": "T2",
+      "check": "Combined recommendation and allergy filtering",
+      "recorded_result": "Skillet ranked first and peanut recipe excluded.",
+      "status": "Pass"
+    },
+    {
+      "id": "T2-02",
+      "task": "T2",
+      "check": "Interactive serving adjustment",
+      "recorded_result": "Increasing servings from two to three changed rice from 150 g to 225 g.",
+      "status": "Pass"
+    },
+    {
+      "id": "T3-01",
+      "task": "T3",
+      "check": "Adding missing recipe ingredients",
+      "recorded_result": "Vegetable pasta selection created a 300 g pasta grocery item.",
+      "status": "Pass"
+    },
+    {
+      "id": "T3-02",
+      "task": "T3",
+      "check": "Saving edited grocery quantities",
+      "recorded_result": "Pasta quantity changed from 300 g to 350 g after saving.",
+      "status": "Pass"
+    },
+    {
+      "id": "P-01",
+      "task": "Profile",
+      "check": "Profile and help navigation",
+      "recorded_result": "Profile and How It Works screens opened successfully.",
+      "status": "Pass"
+    },
+    {
+      "id": "V3-01",
+      "task": "V3 revision",
+      "check": "Declining grocery additions",
+      "recorded_result": "Selecting Not now did not create grocery items.",
+      "status": "Pass"
+    },
+    {
+      "id": "W-01",
+      "task": "Website",
+      "check": "Desktop navigation and layout",
+      "recorded_result": "Pantry, Meals and Recipe screens reached and screenshots captured.",
+      "status": "Pass"
+    },
+    {
+      "id": "W-02",
+      "task": "Website",
+      "check": "Small-screen responsiveness",
+      "recorded_result": "No page-wide horizontal overflow at a 320 px viewport.",
+      "status": "Pass"
+    }
+]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "soen357-meal-planning-assistant-v3",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Round 2 to V3 iteration \u2013 The Vth Division",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test tests/logic.test.js",
+    "verify": "python3 tests/browser_walkthrough.py"
+  }
+}
