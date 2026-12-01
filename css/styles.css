@@ -138,3 +138,5 @@ header h1.brand-name{font-size:.97rem;line-height:1.18;letter-spacing:0;font-wei
 .toast-action:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .pending-panel{border:2px solid #b2d5b4;background:#f7fbf6}
 .pending-panel .btn{margin-top:.4rem}
+
+.mealcard .shopping-preview { display: block; margin-top: .4rem; }

@@ -1,4 +1,8 @@
-# Meal Planning Assistant – Version 3
+# Meal Planning Assistant - Version 4
+
+[Live demo](https://magnusbigras.github.io/soen357_v4/). Meal cards list missing ingredients by name and display a dish icon.
+
+## V3 baseline
 
 SOEN 357 Phase 3 · The Vth Division · **Version 3 (V3)**: V2 revised using Round 2 feedback and additional design review. 
 
@@ -116,7 +120,7 @@ README.md                       Project overview and instructions
 |---|---|---|---|
 | V1 | Output C (Phase 2) | Yazid | [soen357-v1](https://github.com/whoisyazzy/soen357-v1) |
 | V2 | V1 + iteration 1 findings | Magnus | [soen357-v2](https://github.com/MagnusBigras/soen357-v2) |
-| V3 | V2 + iteration 2 review | Fabio | **This repository** |
-| V4 | V3 + iteration 3 findings (final) | Aryan | To be added |
+| V3 | V2 + iteration 2 review | Fabio | [V3 repository](https://github.com/FabioKoshy/SOEN357-Meal-Planning-Assistant) |
+| V4 | V3 + iteration 3 findings (final) | Aryan | [soen357_v4](https://github.com/magnusbigras/soen357_v4) |
 
 Keep each version unchanged once used for testing so results remain comparable. 
